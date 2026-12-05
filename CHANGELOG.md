@@ -1,5 +1,16 @@
 # Changelog
 
+## [0.0.4](https://github.com/SpechtLabs/prose/compare/v0.0.3...v0.0.4) (2026-12-05)
+
+
+### Bug Fixes
+
+* **deps:** update go modules to v0.37.2 ([#101](https://github.com/SpechtLabs/prose/issues/101)) ([f395d16](https://github.com/SpechtLabs/prose/commit/f395d1630052ad74eab28cf463fdebbef4ed995d))
+* **deps:** update go modules to v0.37.3 ([#183](https://github.com/SpechtLabs/prose/issues/183)) ([5a90f45](https://github.com/SpechtLabs/prose/commit/5a90f451d26fbcc9e911a8d103ada0fe87c0a487))
+* **deps:** update module github.com/onsi/ginkgo/v2 to v2.34.0 ([#118](https://github.com/SpechtLabs/prose/issues/118)) ([a2649c6](https://github.com/SpechtLabs/prose/commit/a2649c6bbe26a11dba966776f5be5e39f705afda))
+* **deps:** update module github.com/onsi/ginkgo/v2 to v2.35.0 ([#195](https://github.com/SpechtLabs/prose/issues/195)) ([bbfab0c](https://github.com/SpechtLabs/prose/commit/bbfab0c10f2f07300f32841d96602b5165f35a10))
+* **deps:** update module sigs.k8s.io/controller-runtime to v0.25.3 ([#159](https://github.com/SpechtLabs/prose/issues/159)) ([228067b](https://github.com/SpechtLabs/prose/commit/228067bd55336529ab897699b9b97c427ef15fa6))
+
 ## [0.0.3](https://github.com/SpechtLabs/prose/compare/v0.0.2...v0.0.3) (2026-10-12)
 
 
