@@ -40,7 +40,7 @@ pinact = "5.0.2"
 # markdownlint-cli2 is an npm package, which mise installs with the node below.
 bun = "1.5.0"
 node = "24.24.0"
-markdownlint-cli2 = "0.24.2"
+markdownlint-cli2 = "0.25.0"
 
 # The envtest control plane for the integration tests (see test-envtest) and
 # the sample operators' Makefiles, which take every tool from PATH.
