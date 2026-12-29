@@ -79,6 +79,9 @@ jobs:
           # Authenticates the build-time GitHub API calls for contributors and releases
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
+      - name: Open every page in Chrome
+        run: mise run docs-check
+
       - name: Upload Artifacts
         # Only the deploy job consumes this, and it runs on push/dispatch/schedule.
         if: github.event_name != 'pull_request'
