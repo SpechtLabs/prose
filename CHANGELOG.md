@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.0.5](https://github.com/SpechtLabs/prose/compare/v0.0.4...v0.0.5) (2027-01-02)
+
+
+### Bug Fixes
+
+* **deps:** update go modules ([#255](https://github.com/SpechtLabs/prose/issues/255)) ([43b6129](https://github.com/SpechtLabs/prose/commit/43b612986f2c894138b5623a1d4211bc0a6b20b5))
+
 ## [0.0.4](https://github.com/SpechtLabs/prose/compare/v0.0.3...v0.0.4) (2026-12-26)
 
 
